@@ -1,3 +1,0 @@
-# Writer extensions
-
-* [[SocketWriter]]
