@@ -2,3 +2,5 @@
 
 * [[Home]]
 * [[Configuration]]
+* [[Extensions]]
+  * [[Router]]
